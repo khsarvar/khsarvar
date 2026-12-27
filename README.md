@@ -1,10 +1,10 @@
 # Hi, I'm Sarvar 👋
 
-AI engineer and data scientist based in NYC (open to relocate).
+AI engineer based in NYC.
 
-Most of my work has been in pharma and biotech — building agentic systems at **AbbVie**. I've also done ML research at NYU and founded [AcadyLearn](https://acadylearn.com), an AI app that turns documents into quizzes and flashcards.
+Most of my work has been in pharma and biotech — building agentic systems at **AbbVie** & **Regeneron**. 
 
-I work primarily in Python and R, across ML, agentic systems, and biostatistics.
+I work primarily across ML, Agentic systems, and Statistics.
 
 ## Recent projects
 
