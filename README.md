@@ -14,4 +14,4 @@ I work primarily across ML, Agentic systems, and Statistics.
 
 ## Links
 
-[Portfolio](https://khsarvar.github.io) · [LinkedIn](https://linkedin.com/in/sarvarkhamidov) · [Email](mailto:sk10583@nyu.edu)
+[Portfolio](https://sarvarkh.com) · [LinkedIn](https://linkedin.com/in/sarvarkhamidov) · [Email](mailto:sk10583@nyu.edu)
